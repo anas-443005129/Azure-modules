@@ -1,7 +1,7 @@
 # Base name for Resource Groups
 variable "resource_group_name" {
   type    = string
-  default = "letsgo"
+  default = "letsgo_anas"
 }
 
 # Multiple locations for deployment
@@ -13,7 +13,7 @@ variable "locations" {
 # Container Registry base name (must be globally unique!)
 variable "acr_name" {
   type    = string
-  default = "tacrmyacr"
+  default = "tacrmyacranas"
 }
 
 # ACR SKU: Basic, Standard, Premium
